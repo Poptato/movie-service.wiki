@@ -1,7 +1,13 @@
-# Get All Movies
 ## GET /movies
 ### Returns
 A list of movie objects with attached relations data.
+
+### Example Request
+```bash
+curl -X GET \
+  http://example.com/movies \
+  -H 'cache-control: no-cache'
+```
 
 ### Example Response
 ```json
