@@ -11,7 +11,6 @@ curl -X POST \
   http://example.com/movies \
   -H 'cache-control: no-cache' \
   -H 'content-type: application/json' \
-  -H 'postman-token: a7422d3a-f68a-7aae-4bbc-b8c6ece43515' \
   -d '{
 	"title": "Avengers",
 	"duration": 120,
