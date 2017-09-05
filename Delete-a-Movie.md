@@ -1,4 +1,7 @@
 ## DELETE /movies/:movieId
+### Params
+- **movieId:** an id of existing movie.
+
 ### Returns
 The deleted movie object.
 
