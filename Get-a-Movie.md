@@ -1,4 +1,7 @@
 ## GET /movies/:movieId
+### Params
+- **movieId:** an id of existing movie.
+
 ### Returns
 The requested movie object.
 
