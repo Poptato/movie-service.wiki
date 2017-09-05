@@ -9,7 +9,7 @@ The updated movie object with the new cast member.
 ### Example Request
 ```bash
 curl -X POST \
-  http://localhost:4000/movies/dbca1b4e-b7c8-4d3d-80a0-2b62b4564d51/cast/8d6ffdb1-0eeb-4b09-a834-f1132ff78748/ \
+  http://example.com/movies/dbca1b4e-b7c8-4d3d-80a0-2b62b4564d51/cast/8d6ffdb1-0eeb-4b09-a834-f1132ff78748/ \
   -H 'cache-control: no-cache'
 ```
 
